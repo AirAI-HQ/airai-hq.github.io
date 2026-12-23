@@ -1,0 +1,195 @@
+:root {
+  --vp-font-family-base: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --vp-c-brand-1: #006858;
+  --vp-c-brand-2: #008271;
+  --vp-c-brand-3: #076c5b;
+  --vp-c-brand-soft: #149e8718;
+}
+.dark {
+  --vp-c-bg: #061321;
+  --vp-c-bg-soft: #102235;
+  --vp-c-bg-alt: #091929;
+  --vp-c-bg-elv: #102338;
+  --vp-c-divider: #23354a;
+  --vp-c-brand-1: #65f1d1;
+  --vp-c-brand-2: #98ffe6;
+  --vp-c-brand-3: #1f7a68;
+  --vp-c-text-1: #f1f7ff;
+  --vp-c-text-2: #acbfd2;
+}
+.VPNavBarTitle .title { font-size: 21px; letter-spacing: -.04em; }
+.VPNavBarTitle img.logo { height: 32px; width: 32px; }
+.airai-home .wrap {
+  max-width: 1184px;
+  width: calc(100% - 120px);
+  margin: 0 auto;
+}
+.signal {
+  color: #f6fbff;
+  background: #021121 url('/signal.webp') center bottom / cover no-repeat;
+  border-bottom: 1px solid #325065;
+  --mint: #64f4d3;
+}
+.signal .intro {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  align-items: center;
+  gap: 5%;
+  padding-block: clamp(64px, 7vw, 96px) clamp(88px, 10vw, 148px);
+}
+.eyebrow, .links, .links a, .bar, .bar strong, .networks button,
+.models button, .route, .heading, .heading a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow {
+  color: var(--mint);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: .1em;
+}
+.intro h1 {
+  margin: 24px 0;
+  font-size: clamp(42px, 4.5vw, 66px);
+  line-height: 1.24;
+  letter-spacing: -.045em;
+  font-weight: 700;
+}
+.intro h1 span { color: var(--mint); }
+.intro .lead {
+  font-size: clamp(16px, 1.45vw, 19px);
+  line-height: 1.82;
+  color: #bfd0e3;
+}
+.links { margin-top: 36px; gap: 14px; }
+.links a {
+  height: 49px;
+  padding: 0 22px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 12px;
+  border: 1px solid #42556b;
+  background: #0a1c30;
+  transition: background .18s, transform .18s;
+}
+.links a:hover { background: #18334b; }
+.links .primary { background: var(--mint); color: #002925; border-color: transparent; }
+.links .primary:hover { background: #9ffbe5; }
+.signal :is(a,button):active { transform: translateY(1px); }
+.signal :is(a,button):focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+.demo {
+  width: 100%;
+  max-width: 438px;
+  justify-self: center;
+  color: #e7f2ff;
+  background: #091a2dfa;
+  box-shadow: 0 24px 60px #000c20a1, inset 0 1px 0 #aadeff10;
+  border: 1px solid #375064;
+  border-radius: 20px;
+  font-size: 15px;
+}
+.bar, .heading { justify-content: space-between; }
+.bar { padding: 20px 24px 18px; }
+.bar strong { font-size: 18px; letter-spacing: -.025em; font-weight: 600; }
+.bar img { margin-left: -4px; }
+.bar span, .models p { color: #a1b7ce; font-size: 13px; }
+.networks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #031121;
+  border: 1px solid #23384d;
+  border-radius: 12px;
+  margin-inline: 24px;
+  gap: 4px;
+  padding: 4px;
+}
+.demo button { transition: background .18s, color .18s; }
+.networks button {
+  justify-content: center;
+  border-radius: 8px;
+  min-height: 40px;
+  color: #aabed3;
+}
+.networks button:hover { color: white; }
+.networks button[aria-pressed=true] {
+  color: #fff;
+  background: #243c55;
+  box-shadow: inset 0 0 0 1px #3c5268;
+}
+.models { padding: 18px 24px; min-height: 213px; }
+.models p { margin: 0 0 8px; }
+.models p span { margin-left: 4px; font-variant-numeric: tabular-nums; }
+.models button {
+  width: 100%;
+  gap: 12px;
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: 10px;
+  text-align: left;
+}
+.models button:hover { background: #172d44; }
+.models button[aria-pressed=true] {
+  background: #103a40;
+  color: var(--mint);
+  box-shadow: inset 0 0 0 1px #22665f;
+}
+.models .check { margin-left: auto; }
+.models .note { text-align: center; padding-top: 30px; }
+.route {
+  padding: 0 24px;
+  border-top: 1px solid #273a4d;
+  min-height: 60px;
+  font-size: 14px;
+  color: #b9cce0;
+}
+.route strong { color: var(--mint); font-weight: 500; }
+.product { padding: 72px 0 96px; }
+.heading h2 { font-size: clamp(24px, 3vw, 34px); line-height: 1.3; font-weight: 650; letter-spacing: -.03em; }
+.heading a { color: var(--vp-c-brand-1); font-size: 15px; }
+.product p { color: var(--vp-c-text-2); line-height: 1.8; }
+.product > p { margin: 14px 0 32px; }
+.product-link {
+  display: grid;
+  grid-template-columns: 32px 176px 100px 1fr 22px;
+  gap: 18px;
+  align-items: center;
+  padding-block: 28px;
+  border-top: 1px solid var(--vp-c-divider);
+  transition: color .2s;
+}
+.product-link h3 { font-size: 21px; font-weight: 600; letter-spacing: -.02em; }
+.product-link span { font-size: 14px; }
+.product-link svg:first-child, .product-link:hover, .heading a:hover { color: var(--vp-c-brand-1); }
+.product-link:last-child { border-bottom: 1px solid var(--vp-c-divider); }
+.product-link svg:last-child { transition: transform .2s; }
+.product-link:hover svg:last-child { transform: translate(2px,-2px); }
+@media(max-width: 959px) {
+  .airai-home .wrap { width: calc(100% - 72px); }
+  .signal .intro { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .intro h1 { font-size: 4.6vw; }
+  .intro .lead { font-size: 15px; }
+  .product-link { grid-template-columns: 32px 1fr auto 24px; gap: 8px 14px; }
+  .product-link p { grid-area: 2 / 2 / 3 / -1; }
+}
+@media(max-width: 759px) {
+  .airai-home .wrap { width: calc(100% - 44px); max-width: 500px; }
+  .signal { background-size: auto 65%; background-position: 63% bottom; }
+  .signal .intro { grid-template-columns: 1fr; padding: 46px 0 60px; gap: 40px; }
+  .intro h1 { font-size: clamp(32px, 9.6vw, 48px); margin: 16px 0; }
+  .links { margin-top: 24px; }
+  .links a { height: 46px; padding-inline: 16px; font-size: 15px; }
+  .demo { max-width: none; font-size: 14px; }
+  .bar { padding: 14px 16px; }
+  .networks { margin-inline: 16px; }
+  .models { padding: 12px 16px; min-height: 201px; }
+  .route { padding: 0 16px; font-size: 13px; min-height: 52px; }
+  .product { padding: 44px 0 64px; }
+  .product p { font-size: 15px; }
+  .product-link h3 { font-size: 17px; }
+  .product-link { gap: 10px 8px; padding-block: 22px; }
+  .product-link span { font-size: 12px; }
+}
+@media(prefers-reduced-motion: reduce) {
+  .airai-home *, .airai-home *::before, .airai-home *::after { transition: none !important; }
+}
